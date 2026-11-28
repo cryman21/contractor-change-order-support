@@ -1,6 +1,6 @@
 # Delete your Change Order Pro Contractor account
 
-[English](#english) · [Español](#espanol)
+[English](#english) · [Español](#español)
 
 ## English
 
