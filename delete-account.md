@@ -1,19 +1,27 @@
-# Delete Account
+# Delete your Change Order Pro Contractor account
 
-Last updated: 2026
+[English](#english) · [Español](#espanol)
 
-You can permanently delete your Contractor Change Order account directly from inside the app.
+## English
 
-## Delete your account in the app
-1. Sign in to your account
-2. Open the dashboard
-3. Tap **Settings**
-4. Tap **Delete Account**
-5. Confirm deletion
+1. Sign in to Change Order Pro Contractor.
+2. Open **Settings → Delete Account** and confirm in **Manage Account**.
+3. If the app requests sign-in again, use the provider already linked to your account, verify the account shown, and confirm again.
 
-This permanently deletes your account and associated project data.
+Export any documents you need before requesting deletion. Deleting your account does not cancel an Apple subscription. You can manage or cancel it in [Apple Subscriptions](https://apps.apple.com/account/subscriptions/).
 
-## Need help?
-If you have trouble accessing your account deletion option, contact:
+**If you cannot sign in, update the app, or complete deletion:** email [support.glabsstudio@gmail.com](mailto:support.glabsstudio@gmail.com) from the linked email address if you can. Include the app name and what prevents deletion. Support may ask you to verify ownership. Keep passwords, verification codes, access tokens, deletion receipt codes, and payment details private.
 
-support.glabsstudio@gmail.com
+[Privacy Policy](privacy)
+
+## Español
+
+1. Inicia sesión en Change Order Pro Contractor.
+2. Abre **Configuración → Eliminar cuenta** y confirma en **Administrar cuenta**.
+3. Si la app te pide iniciar sesión de nuevo, usa el proveedor vinculado a tu cuenta, verifica la cuenta que aparece y confirma otra vez.
+
+Exporta los documentos que quieras conservar antes de solicitar la eliminación. Eliminar tu cuenta no cancela una suscripción de Apple. Puedes administrarla o cancelarla en [Suscripciones de Apple](https://apps.apple.com/account/subscriptions/).
+
+**Si no puedes iniciar sesión, actualizar la app o completar la eliminación:** escribe a [support.glabsstudio@gmail.com](mailto:support.glabsstudio@gmail.com) desde la dirección vinculada, si puedes. Incluye el nombre de la app y explica qué te impide eliminar la cuenta. Soporte podría pedirte que verifiques la titularidad. Mantén en privado contraseñas, códigos de verificación, credenciales de acceso, códigos de eliminación y datos de pago.
+
+[Aviso de Privacidad](privacy)
