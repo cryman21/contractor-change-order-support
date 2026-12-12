@@ -4,16 +4,18 @@
 
 <p>
   <a href="#english">English</a> |
-  <a href="#espanol">Español</a>
+  <a href="#espanol" lang="es">Español</a> |
+  <a href="./">Support / Soporte</a> |
+  <a href="delete-account">Account deletion / Eliminar cuenta</a>
 </p>
 
 <hr>
 
 <h2 id="english">Privacy Policy</h2>
 
-<p><strong>Last updated: November 30, 2026</strong></p>
+<p><strong>Effective date: December 12, 2026</strong></p>
 
-<p>This policy takes effect when published. It describes how <strong>G-Labs Studio</strong> handles personal information when you use Change Order Pro Contractor, contact support, or visit the app's support pages.</p>
+<p>This policy describes how the independent developer behind <strong>G-Labs Studio</strong> handles personal information when you use Change Order Pro Contractor, contact support, or visit the app's support pages.</p>
 
 <p>Privacy contact: <a href="mailto:support.glabsstudio@gmail.com">support.glabsstudio@gmail.com</a></p>
 
@@ -177,6 +179,20 @@
 
 <p>Please protect your account, share documents only with intended recipients and avoid sending passwords or full payment details to support.</p>
 
+<p><strong>Lifetime free AI allowance.</strong> After account deletion, we keep a protected, pseudonymous reference derived from a verified sign-in identity and an aggregate count of free AI uses. This prevents account deletion and re-registration from creating another lifetime allowance, including when supported sign-in methods were linked. We retain this information while we offer the lifetime allowance and need the record to prevent abuse. This record excludes customer and project data, files, photos, signatures, prompts, drafts and original provider credentials.</p>
+
+<h3>Android and Google Play</h3>
+
+<p>The App Store version covered above is currently available. Android-specific features described here apply to the prepared Google Play version when it is released and the relevant services are enabled.</p>
+
+<p>On Android, Google Play handles subscription payments, renewals and cancellation. When purchases are available, we use an encrypted purchase token and limited details, such as product, status and renewal dates, to verify or restore Pro, prevent misuse and reconcile refunds or expiry. The app does not receive the card or bank details you give Google. Use <a href="https://play.google.com/store/account/subscriptions?package=com.glabsstudio.changeorder">Google Play subscriptions</a> to manage or cancel. Deleting the app account does not cancel either store’s subscription.</p>
+
+<p>When protected workspace sync is enabled on Android, we use Supabase and private Storage for the records and files you sync. We use a protected session credential and a server-side digest to authorize sync and revoke a session’s access when needed. The app keeps offline edits and generated files locally until the server can confirm sync.</p>
+
+<p>Android dictation uses the device’s speech recognition service when you tap the microphone and grant permission. Depending on the service, language and settings, recognition may take place on the device or remotely. The app receives editable text. It does not upload original dictation audio to Supabase or OpenAI. You may type instead, revoke microphone permission in Android settings, or withdraw AI data-sharing consent in the app for future requests. See your speech provider’s privacy materials for its processing and retention.</p>
+
+<p>When the Android AI service is enabled, input and output may be checked for unsafe content. If you report an AI draft in the app, we receive the reason and any excerpt you choose to include, for safety review. Remove unnecessary personal details before submitting a report. The service is designed to remove reports after 30 days or with account deletion, subject to legal or security obligations.</p>
+
 <h3>8. Account Deletion and Subscription Recovery</h3>
 
 <p>You can permanently delete your account directly from the application.</p>
@@ -251,9 +267,9 @@ Change Order Pro Contractor</p>
 
 <h2 id="espanol">Aviso de Privacidad</h2>
 
-<p><strong>Última actualización: 30 de noviembre de 2026</strong></p>
+<p><strong>Vigente a partir del 12 de diciembre de 2026</strong></p>
 
-<p>Este aviso entra en vigor al publicarse. Describe cómo <strong>G-Labs Studio</strong> trata los datos personales cuando utilizas Change Order Pro Contractor, contactas con soporte o visitas las páginas de asistencia de la aplicación.</p>
+<p>Este aviso describe cómo el desarrollador independiente de <strong>G-Labs Studio</strong> trata los datos personales cuando utilizas Change Order Pro Contractor, contactas con soporte o visitas las páginas de asistencia de la aplicación.</p>
 
 <p>Contacto de privacidad: <a href="mailto:support.glabsstudio@gmail.com">support.glabsstudio@gmail.com</a></p>
 
@@ -428,6 +444,20 @@ Change Order Pro Contractor</p>
 <p>Aplicamos medidas como cifrado durante la transmisión y controles de acceso asociados a la cuenta.</p>
 
 <p>Protege tus credenciales, comparte documentos únicamente con los destinatarios previstos y evita enviar contraseñas o datos completos de pago a soporte.</p>
+
+<p><strong>Límite gratuito de IA de por vida.</strong> Después de eliminar tu cuenta, conservamos una referencia seudonimizada y protegida derivada de una identidad de inicio de sesión verificada y el total de usos gratuitos de IA. Así evitamos que eliminar la cuenta y volver a registrarse genere otro límite de por vida, incluso si se habían vinculado métodos de acceso compatibles. Conservamos esa información mientras ofrezcamos el límite de por vida y necesitemos el registro para prevenir abusos. Este registro excluye datos de clientes y obras, archivos, fotos, firmas, solicitudes, borradores y credenciales originales del proveedor.</p>
+
+<h3>Android y Google Play</h3>
+
+<p>La versión de App Store descrita arriba está disponible. Las funciones específicas de Android se aplicarán a la versión preparada para Google Play cuando se publique y se habiliten los servicios correspondientes.</p>
+
+<p>En Android, Google Play gestiona los pagos, las renovaciones y las cancelaciones de las suscripciones. Cuando las compras estén disponibles, usamos un token de compra cifrado y datos limitados, como el producto, el estado y las fechas de renovación, para verificar o restaurar Pro, prevenir abusos y conciliar reembolsos o vencimientos. La aplicación no recibe los datos de tarjeta o cuenta bancaria que proporcionas a Google. Puedes administrar o cancelar la suscripción en <a href="https://play.google.com/store/account/subscriptions?package=com.glabsstudio.changeorder">Suscripciones de Google Play</a>. Eliminar la cuenta de la aplicación no cancela una suscripción de ninguna de las dos tiendas.</p>
+
+<p>Cuando la sincronización protegida del espacio de trabajo está habilitada en Android, usamos Supabase y almacenamiento privado para los registros y archivos que sincronizas. Usamos una credencial de sesión protegida y una huella en el servidor para autorizar la sincronización y revocar el acceso de una sesión cuando haga falta. La aplicación conserva en el dispositivo los cambios sin conexión y los archivos creados hasta que el servidor pueda confirmar la sincronización.</p>
+
+<p>El dictado en Android usa el servicio de reconocimiento de voz del dispositivo después de tocar el micrófono y conceder permiso. Según el servicio, el idioma y la configuración, la voz puede procesarse en el dispositivo o de forma remota. La aplicación recibe texto editable. No envía el audio original a Supabase ni a OpenAI. Puedes escribir en su lugar, retirar el permiso del micrófono en los ajustes de Android o retirar tu autorización para futuras solicitudes de IA en la aplicación. Consulta el aviso de tu proveedor de voz para conocer su tratamiento y conservación.</p>
+
+<p>Cuando el servicio de IA de Android está habilitado, podemos revisar el texto enviado y el resultado para detectar contenido peligroso. Si reportas un borrador de IA en la aplicación, recibimos el motivo y el fragmento que decidas incluir para revisar el caso. Elimina datos personales innecesarios antes de reportarlo. El servicio está diseñado para eliminar los reportes a los 30 días o con la eliminación de la cuenta, salvo obligaciones legales o de seguridad.</p>
 
 <h3>8. Eliminación de Cuenta y Recuperación de Suscripciones</h3>
 

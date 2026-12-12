@@ -1,27 +1,18 @@
-# Delete your Change Order Pro Contractor account
+<h1>Delete your Change Order Pro Contractor account</h1>
 
-[English](#english) · [Español](#español)
+<p><strong>G-Labs Studio</strong></p>
+<p><a href="#english">English</a> | <a href="#español" lang="es">Español</a> | <a href="./">Support / Soporte</a></p>
+<h2 id="english">Delete your account</h2>
+<p>Open Settings, choose Delete account, and confirm in Manage Account. If prompted, sign in again with the linked provider, verify the account shown, and confirm again. Export the documents you need beforehand.</p>
+<p>This deletes your Change Order Pro Contractor app account and its synced workspace records and private files, subject to the limited retention described in the Privacy Policy. Your underlying Google or Apple account remains active. If confirmation is interrupted, reopen the app on the same device to check the request status. We retain a pseudonymous verified sign-in reference and the total free AI uses while needed to enforce the lifetime allowance and prevent abuse.</p>
+<p>To request deletion on the web without signing in, email <a href="mailto:support.glabsstudio@gmail.com">support.glabsstudio@gmail.com</a> from the address linked to the account if you can. Use the subject “Change Order Pro Contractor account deletion”. Include your account email and tell us you want to delete the account and associated data. Support may need to verify your identity. Keep passwords, verification codes, access tokens, deletion receipt codes and payment details private.</p>
+<p>Deleting your app account leaves your store subscription in place. On Android, manage or cancel it through <a href="https://play.google.com/store/account/subscriptions?package=com.glabsstudio.changeorder">Google Play subscriptions</a>. For Apple purchases, the existing Apple billing arrangement remains in place. Manage or cancel it through <a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a>. If you recreate your app account, use the same previously linked Apple or Google identity and verified email, then choose Restore Purchases. Contact support if ownership cannot be confirmed.</p>
+<p><a href="privacy#english">Privacy Policy</a></p>
 
-## English
-
-1. Sign in to Change Order Pro Contractor.
-2. Open **Settings → Delete Account** and confirm in **Manage Account**.
-3. If the app requests sign-in again, use the provider already linked to your account, verify the account shown, and confirm again.
-
-Export any documents you need before requesting deletion. Deleting your account does not cancel an Apple subscription. You can manage or cancel it in [Apple Subscriptions](https://apps.apple.com/account/subscriptions/).
-
-**If you cannot sign in, update the app, or complete deletion:** email [support.glabsstudio@gmail.com](mailto:support.glabsstudio@gmail.com) from the linked email address if you can. Include the app name and what prevents deletion. Support may ask you to verify ownership. Keep passwords, verification codes, access tokens, deletion receipt codes, and payment details private.
-
-[Privacy Policy](privacy)
-
-## Español
-
-1. Inicia sesión en Change Order Pro Contractor.
-2. Abre **Configuración → Eliminar cuenta** y confirma en **Administrar cuenta**.
-3. Si la app te pide iniciar sesión de nuevo, usa el proveedor vinculado a tu cuenta, verifica la cuenta que aparece y confirma otra vez.
-
-Exporta los documentos que quieras conservar antes de solicitar la eliminación. Eliminar tu cuenta no cancela una suscripción de Apple. Puedes administrarla o cancelarla en [Suscripciones de Apple](https://apps.apple.com/account/subscriptions/).
-
-**Si no puedes iniciar sesión, actualizar la app o completar la eliminación:** escribe a [support.glabsstudio@gmail.com](mailto:support.glabsstudio@gmail.com) desde la dirección vinculada, si puedes. Incluye el nombre de la app y explica qué te impide eliminar la cuenta. Soporte podría pedirte que verifiques la titularidad. Mantén en privado contraseñas, códigos de verificación, credenciales de acceso, códigos de eliminación y datos de pago.
-
-[Aviso de Privacidad](privacy)
+<span id="espanol"></span>
+<h2 id="español" lang="es-MX">Elimina tu cuenta</h2>
+<p>Abre Configuración, elige Eliminar cuenta y confirma en Administrar cuenta. Si se solicita, vuelve a iniciar sesión con el proveedor vinculado, verifica la cuenta que se muestra y confirma otra vez. Exporta primero los documentos que necesites conservar.</p>
+<p>Se elimina tu cuenta de Change Order Pro Contractor y sus registros sincronizados y archivos privados, con las excepciones de conservación descritas en el Aviso de privacidad. Tu cuenta de Google o Apple sigue activa. Si se interrumpe la confirmación, vuelve a abrir la app en el mismo dispositivo para comprobar el estado de la solicitud. Conservamos una referencia seudonimizada de inicio de sesión y el total de usos gratuitos de IA mientras sea necesario para aplicar el límite de por vida y prevenir abusos.</p>
+<p>Para solicitar la eliminación por internet sin iniciar sesión, escribe a <a href="mailto:support.glabsstudio@gmail.com">support.glabsstudio@gmail.com</a> desde la dirección vinculada a tu cuenta, si puedes. Usa el asunto «Eliminación de cuenta de Change Order Pro Contractor». Indica el correo de tu cuenta y solicita la eliminación de la cuenta y de los datos asociados. Soporte podrá pedirte que verifiques tu identidad. Mantén privadas tus contraseñas, códigos de verificación, credenciales de acceso, códigos de eliminación y datos de pago.</p>
+<p>Si eliminas tu cuenta de la app, la suscripción de la tienda sigue vigente. En Android, adminístrala o cancélala en <a href="https://play.google.com/store/account/subscriptions?package=com.glabsstudio.changeorder">Suscripciones de Google Play</a>. En las compras de Apple, sigue vigente la facturación de Apple. Adminístrala o cancélala en <a href="https://apps.apple.com/account/subscriptions">Suscripciones de Apple</a>. Si vuelves a crear tu cuenta, usa la misma cuenta de Apple o Google que habías vinculado y el mismo correo verificado. Luego elige Restaurar compras. Escribe a soporte si la app no puede confirmar la titularidad.</p>
+<p><a href="privacy#espanol">Aviso de privacidad</a> · <a href="#english" lang="en">English</a></p>
