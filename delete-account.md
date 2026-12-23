@@ -9,6 +9,12 @@
 <p>Deleting your app account leaves your store subscription in place. On Android, manage or cancel it through <a href="https://play.google.com/store/account/subscriptions?package=com.glabsstudio.changeorder">Google Play subscriptions</a>. For Apple purchases, the existing Apple billing arrangement remains in place. Manage or cancel it through <a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a>. If you recreate your app account, use the same previously linked Apple or Google identity and verified email, then choose Restore Purchases. Contact support if ownership cannot be confirmed.</p>
 <p><a href="privacy#english">Privacy Policy</a></p>
 
+<h2 id="partial-data-deletion">Delete specific data without deleting your account</h2>
+<p>On Android, you can delete individual projects, change orders or invoices from within Change Order Pro Contractor without deleting your account. Open the relevant record and use its delete option. Export any documents you need to keep before deleting records.</p>
+<p>If you are offline, deletion of synced cloud records is not complete until synchronization succeeds.</p>
+<p>To request assistance with deleting specific data while keeping your account active, email <a href="mailto:support.glabsstudio@gmail.com">support.glabsstudio@gmail.com</a>. Use the subject "Change Order Pro Contractor partial data deletion". Include your account email and identify the records or data you want deleted. Support may need to verify your identity. Do not send passwords, verification codes or payment details.</p>
+<p>For information about data retention, see our <a href="privacy#english">Privacy Policy</a>.</p>
+
 <span id="espanol"></span>
 <h2 id="español" lang="es-MX">Elimina tu cuenta</h2>
 <p>Abre Configuración, elige Eliminar cuenta y confirma en Administrar cuenta. Si se solicita, vuelve a iniciar sesión con el proveedor vinculado, verifica la cuenta que se muestra y confirma otra vez. Exporta primero los documentos que necesites conservar.</p>
